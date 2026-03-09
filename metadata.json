@@ -1,0 +1,7 @@
+{
+  "name": "Shampetto",
+  "description": "Sito professionale per il lavaggio cani self-service Shampetto a Monterenzio, basato sulla tecnologia Magic Box di Pelomagia.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
